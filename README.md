@@ -1,8 +1,8 @@
-# DSH 新手导航 · 0.2.2
+# DSH 新手导航 · 0.2.3
 
 第一次用 DeepSeek Harness，先选你想做的事情。导航按 9 种用途整理插件，也能查看每一项是否已安装、从哪里下载、这次要改哪些设置。
 
-[GitHub 发行版](https://github.com/AXTUT/dsh-first-run/releases/latest) · [npm](https://www.npmjs.com/package/dsh-first-run) · [反馈问题](https://github.com/AXTUT/dsh-first-run/issues)
+[GitHub 发行版](https://github.com/AXTUT/dsh-first-run/releases/latest) · [npm](https://www.npmjs.com/package/@axtut/dsh-first-run) · [反馈问题](https://github.com/AXTUT/dsh-first-run/issues)
 
 打开 **插件 → 新手导航**。想用 ChatGPT 就选「接入其他 AI」，要预览公式就选「学习与写作」，要看待办和进度就选「任务管理」。选好插件后，核对本次变更，点「一键配置」。
 
@@ -13,8 +13,10 @@
 ## 第一次安装
 
 1. 在 DSH 桌面端打开 **插件 → 添加插件 → 安装第三方插件**。
-2. 在「包名或地址」填 `dsh-first-run`，不用填版本号。核对项目是 `AXTUT/dsh-first-run`，选择安装并启用。如果使用 GitHub，可改填 [Release 安装包的直链](https://github.com/AXTUT/dsh-first-run/releases/download/v0.2.2/dsh-first-run-0.2.2.tgz)，或下载附件后填本机完整路径。选一种方式即可，无需解压。
+2. 在「包名或地址」填 `@axtut/dsh-first-run`，保留开头的 `@axtut/`，不用填版本号。核对项目为 `AXTUT/dsh-first-run`，安装并启用。如果当前软件源还没同步，可粘贴 [GitHub 安装包直链](https://github.com/AXTUT/dsh-first-run/releases/download/v0.2.3/dsh-first-run-0.2.3.tgz)，或下载附件后填本机完整路径。选一种方式即可，无需解压。
 3. 若 DSH 提示重启，请按提示操作。回到「插件」，打开「新手导航」页签。先点「查看插件状态」看看已有的功能，再决定是否更改。
+
+**已经通过 GitHub 装过 0.2.2？** 旧版只在 GitHub 发布。新版改用了带 `@axtut/` 的包名，选配功能相同。旧版可继续用；如需切换，请先从「插件 → 已安装」移除旧的「新手导航」，再装新版，避免两个导航同时加载。移除导航不会卸载之前由它配置的其他插件。
 
 按 DSH 0.2.2-rc.5 的插件管理器接口制作。无需自己安装 Node.js 或执行构建命令。导航只负责插件选配，不代办账号登录，也不存储密钥。
 

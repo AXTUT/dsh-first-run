@@ -1,6 +1,6 @@
 {
-  "name": "dsh-first-run",
-  "version": "0.2.2",
+  "name": "@axtut/dsh-first-run",
+  "version": "0.2.3",
   "repository": { "type": "git", "url": "git+https://github.com/AXTUT/dsh-first-run.git" },
   "homepage": "https://github.com/AXTUT/dsh-first-run#readme",
   "bugs": { "url": "https://github.com/AXTUT/dsh-first-run/issues" },
