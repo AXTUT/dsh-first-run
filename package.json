@@ -1,0 +1,26 @@
+{
+  "name": "dsh-first-run",
+  "version": "0.2.2",
+  "repository": { "type": "git", "url": "git+https://github.com/AXTUT/dsh-first-run.git" },
+  "homepage": "https://github.com/AXTUT/dsh-first-run#readme",
+  "bugs": { "url": "https://github.com/AXTUT/dsh-first-run/issues" },
+  "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "onboarding", "新手导航"],
+  "description": "Set up a DSH starter pack or choose plugins by task, from AI connections and coding to writing, video and collaboration.",
+  "type": "module",
+  "engines": { "dsh": ">=0.2.2-rc.5 <0.3.0" },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "client.js", "cordis.patch.yml", "locale/*.json", "icon.svg", "README.md"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-plugin-manager"]
+    }
+  }
+}
