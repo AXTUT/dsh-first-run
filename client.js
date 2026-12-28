@@ -16,6 +16,7 @@
         previewTip: '已选中可配置的推荐项，可取消勾选。跳过已启用和已装后停用的扩展，保留现有版本。',
         thirdCount: '其中第三方 {n} 项', trust: '第三方插件以你的权限运行，请核对来源。',
         noBatch: '没有可批量配置的推荐项', keepOff: '保留停用', unavailable: '此版本未提供',
+        incompatible: '版本不兼容', requiresOtherHost: '此插件版本声明的兼容范围不含 DSH {version}，已跳过新装。',
         sourceRegistry: 'npm', sourceTarball: 'GitHub Release', sourceGit: 'GitHub 仓库', installedLabel: '已安装',
         sourceVersion: '公开版本 {version}', sourceLink: '查看{title}的公开来源：{source}，版本 {version}（新窗口）',
         legacyStudy: '旧版学习工具', legacyKept: '已保留旧版', studyConflict: '需检查学习预设', manageLegacy: '管理旧版',
@@ -102,6 +103,7 @@
         previewTip: 'Uncheck any you do not need. Active plugins and disabled profile extensions are skipped. Existing versions are kept.',
         thirdCount: 'Third-party: {n}', trust: 'Third-party plugins run with your permissions. Check their source first.',
         noBatch: 'No batch changes available', keepOff: 'Kept disabled', unavailable: 'Not offered here',
+        incompatible: 'Incompatible version', requiresOtherHost: 'This version does not declare support for DSH {version}. Installation skipped.',
         sourceRegistry: 'npm', sourceTarball: 'GitHub Release', sourceGit: 'GitHub repository', installedLabel: 'Installed',
         sourceVersion: 'Public version {version}', sourceLink: 'View the public source for {title}: {source}, version {version} (new window)',
         legacyStudy: 'Legacy study tools', legacyKept: 'Kept legacy version', studyConflict: 'Check study presets', manageLegacy: 'Manage legacy version',
@@ -366,7 +368,8 @@
               h('span', { className: 'fr-name' }, name),
               h('span', { className: 'fr-minor' }, t(row.key + 'Desc')),
               (row.external || row.agent) && packageId,
-              row.key === 'connect' && h('span', { className: 'fr-minor' }, connectHint(row.status)),
+              row.status === 'incompatible' ? h('span', { className: 'fr-warn' }, t('requiresOtherHost', { version: row.hostVersion }))
+                : row.key === 'connect' && h('span', { className: 'fr-minor' }, connectHint(row.status)),
               row.detail && h('span', { className: 'fr-warn' }, row.detail)),
             !row.action && !row.manage && ['active', 'saved', 'partial'].includes(row.status)
               && h('details', { className: 'fr-minor' }, h('summary', null, t('closeHelp')), t('closePrompt', { name: row.name })))
@@ -490,11 +493,6 @@
   // Only catalog constants can supply public links and install targets. A saved file/link spec is private.
   const registry = (name, version) => ({ name, version, kind: 'registry', target: `${name}@${version}`,
     page: `https://www.npmjs.com/package/${name}/v/${version}` })
-  const release = (name, version) => {
-    const releases = `https://github.com/AXTUT/${name}/releases`
-    return { name, version, kind: 'tarball', page: `${releases}/tag/v${version}`,
-      target: `${releases}/download/v${version}/${name}-${version}.tgz` }
-  }
   const languageRepo = 'https://github.com/qingmomo233/dsh-thinking-language'
   const languageRev = '27071ca1d19869f74084d16dc9d2650289611983'
   const oldStudy = 'dsh-ds-tools'
@@ -507,15 +505,15 @@
     browser: registry('dsh-builtin-browser', '1.3.0'), search: registry('dsh-web-search-pro', '0.3.2'),
     codexAgent: agent('codex'), claudeAgent: agent('claude-code'),
     connect: registry('dsh-codex-connect', '0.2.0-alpha.16'),
-    progress: registry('dsh-action-progress', '1.7.0'), todos: registry('dsh-todo-progress', '1.2.3'),
-    compression: registry('billion-context', '0.1.219'), formula: registry('dsh-latex-input', '0.1.3'),
-    video: registry('dsh-remotion', '0.14.0'), transfer: registry('dsh-plugin-dualtransfer', '0.2.16'),
-    gesture: registry('dsh-gesture-control', '0.1.9'), pilot: registry('@momasiku/dsh-pilot', '0.7.8'),
+    progress: registry('dsh-action-progress', '1.7.1'), todos: registry('dsh-todo-progress', '1.2.3'),
+    compression: registry('billion-context', '0.1.219'), formula: registry('dsh-latex-input', '0.1.4'),
+    video: registry('dsh-remotion', '0.14.0'), transfer: registry('dsh-plugin-dualtransfer', '0.2.17'),
+    gesture: registry('dsh-gesture-control', '0.1.10'), pilot: registry('@momasiku/dsh-pilot', '0.7.8'),
     guard: registry('cc-safety-net', '2.10.2'), reloadUI: registry('dsh-unlag', '1.17.20'),
     language: { name: 'dsh-thinking-language', version: '2.0.1', kind: 'git',
       target: `git+${languageRepo}.git#${languageRev}`, page: `${languageRepo}/tree/${languageRev}` },
-    study: registry('dsh-study-tools', '0.2.6'), bookmark: release('dsh-reading-bookmark', '1.1.2'),
-    completion: release('dsh-completion-check', '1.0.1'), preset: adapter('@local/dsh-study-preset-compat'),
+    study: registry('dsh-study-tools', '0.2.7'), bookmark: registry('dsh-reading-bookmark', '1.1.4'),
+    completion: registry('dsh-completion-check', '1.0.3'), preset: adapter('@local/dsh-study-preset-compat'),
     digests: adapter('@local/dsh-guarded-digests'), studyMode: adapter('@local/dsh-study-code-mode-compat'),
     statusEntry: { name: 'dsh-purge', statusOnly: true, kind: 'tarball' },
   }
@@ -536,9 +534,13 @@
     'vision', 'context', 'todos', 'browser', 'progress', 'search', 'connect']
   const byName = new Map(Object.entries(catalog).map(([key, spec]) => [spec.name, key]))
   byName.set(oldStudy, 'legacyStudy')
-  const hidden = new Set(['base', 'web-app', 'headless', 'sdk-app', 'acp-app', 'sdk-minimal',
-    'experimental-terminal-bundle', 'experimental-tool-worktree'].map(s => '@deepseek-ai/dsh-' + s))
+  // Do not offer a Manage button for bundles with no detail page in this renderer.
+  const hidden = new Set(['base', 'web-app', 'desktop-host', 'headless', 'sdk-app', 'sdk-preset', 'acp-app', 'sdk-minimal',
+    'cua-mcp', 'client-ui-environment', 'client-ui-exec-host', 'experimental-tool-worktree'].map(s => '@deepseek-ai/dsh-' + s))
+  if (!('dshDesktop' in globalThis)) hidden.add('@deepseek-ai/dsh-office-frame-forwarding-bundle')
   const canManage = pkg => !!pkg && !hidden.has(pkg.name) && pkg.name !== 'dsh-purge' &&
+    // The bundled terminal gained a Plugins page after 0.2.2.
+    (pkg.name !== catalog.terminal.name || (pkg.version && !/^0\.2\.2(?:[-+]|$)/.test(pkg.version))) &&
     (pkg.listedByDefault !== false || pkg.enabled || pkg.installed)
   const active = status => status === 'active' || status === 'shared'
   const builtins = { files: 'file-reference-local', documents: 'office-kit', web: 'web' }
@@ -559,8 +561,20 @@
     state = { ...state, ...next }
     for (const fn of listeners) fn()
   }
+  // The 0.3+ Remote contract requires the options argument even for a full list.
+  // Older gateways reject it before dispatch. Only adapt that exact local arity error.
+  let legacyList = false
+  async function listBundles() {
+    if (legacyList) return manager.listBundles()
+    try { return await manager.listBundles({}) }
+    catch (error) {
+      if (error?.message !== 'client api: pluginManager/listBundles expected 0 argument(s), got 1') throw error
+      legacyList = true
+      return manager.listBundles()
+    }
+  }
   async function readInventory() {
-    const [bundles, plugins] = (await Promise.all([manager.listBundles(), manager.listPlugins()])).map(readValue)
+    const [bundles, plugins] = (await Promise.all([listBundles(), manager.listPlugins()])).map(readValue)
     if (!Array.isArray(bundles) || !Array.isArray(plugins)) throw new Error('inventory')
     return { bundles: new Map(bundles.map(pkg => [pkg.name, pkg])), plugins: new Map(plugins.map(row => [row.entryId, row])) }
   }
@@ -619,6 +633,18 @@
     const selected = custom.filter(item => state.inventory && sameAction(row(item.key, state.inventory, state.access), item)).map(item => item.key)
     publish({ scene, selected, preview: null })
   }
+  // Pinned npm manifests only. DSH includes prereleases in ranges, so <0.3.0
+  // accepts a 0.3.0 RC, whereas <0.3.0-0 does not. Installed copies are Host-managed.
+  function excludesHost(target, version) {
+    if (!/^0\.[34]\.0(?:[-+]|$)/.test(version)) return false
+    switch (target) {
+      case 'dsh-todo-progress@1.2.3':
+      case 'dsh-codex-connect@0.2.0-alpha.16': return true
+      case 'dsh-builtin-browser@1.3.0': return !version.startsWith('0.3.0-')
+      case 'dsh-web-search-pro@0.3.2': return version.startsWith('0.4.')
+      default: return false
+    }
+  }
   function row(key, inventory, access) {
     const spec = catalog[key], pkg = inventory.bundles.get(spec.name)
     const present = !!pkg && pkg.availability !== 'missing'
@@ -674,6 +700,8 @@
       return { ...show('enable'), action: 'enable', identity: versionOf(pkg) }
     }
     if (pkg || !spec.target || !access.install) return show(pkg ? 'broken' : 'locked')
+    const hostVersion = inventory.bundles.get('@deepseek-ai/dsh-base')?.version
+    if (excludesHost(spec.target, hostVersion)) return { ...show('incompatible'), hostVersion }
     return { ...show('install'), action: 'install', spec: spec.target }
   }
   const sameAction = (a, b) => a.key === b.key && a.action === b.action && a.identity === b.identity &&

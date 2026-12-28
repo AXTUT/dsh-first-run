@@ -1,13 +1,13 @@
 {
   "name": "@axtut/dsh-first-run",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "repository": { "type": "git", "url": "git+https://github.com/AXTUT/dsh-first-run.git" },
   "homepage": "https://github.com/AXTUT/dsh-first-run#readme",
   "bugs": { "url": "https://github.com/AXTUT/dsh-first-run/issues" },
   "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "onboarding", "新手导航"],
   "description": "Set up a DSH starter pack or choose plugins by task, from AI connections and coding to writing, video and collaboration.",
   "type": "module",
-  "engines": { "dsh": ">=0.2.2-rc.5 <0.3.0" },
+  "engines": { "dsh": ">=0.2.2-rc.5 <0.2.3-0 || >=0.3.0-rc.1 <0.3.1-0 || >=0.4.0-rc.1 <0.4.1-0" },
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
