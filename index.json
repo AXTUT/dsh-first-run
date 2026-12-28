@@ -1,0 +1,264 @@
+{
+  "format": 1,
+  "title": {
+    "en": "AXTUT plugins",
+    "zh": "AXTUT 插件",
+    "zh-cn": "AXTUT 插件"
+  },
+  "description": {
+    "en": "DSH plugins published by AXTUT. This is a third-party feed. Check the package source before installing.",
+    "zh": "AXTUT 发布的 DSH 插件。按名称搜索，在安装前核对来源。第三方索引。",
+    "zh-cn": "AXTUT 发布的 DSH 插件。按名称搜索，在安装前核对来源。第三方索引。"
+  },
+  "plugins": [
+    {
+      "name": "@axtut/dsh-first-run",
+      "title": {
+        "en": "Getting started",
+        "zh": "新手导航",
+        "zh-cn": "新手导航"
+      },
+      "description": {
+        "en": "Browse plugins by task and preview changes before confirming. Installed versions are kept.",
+        "zh": "按用途挑选插件。先预览要安装或开启的项目，再自己确认，保留已装版本。",
+        "zh-cn": "按用途挑选插件。先预览要安装或开启的项目，再自己确认，保留已装版本。"
+      },
+      "author": "AXTUT",
+      "homepage": "https://github.com/AXTUT/dsh-first-run/releases/tag/v0.2.4",
+      "repository": {
+        "url": "https://github.com/AXTUT/dsh-first-run"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZmlyc3QtcnVuLWNvbXBhc3MiIHgxPSIxMSIgeTE9IjciIHgyPSIyNCIgeTI9IjI4IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIHN0b3AtY29sb3I9IiM2N0M3RkUiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMzRjc3RDgiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxjaXJjbGUgY3g9IjE4IiBjeT0iMTgiIHI9IjkuOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI2ZpcnN0LXJ1bi1jb21wYXNzKSIgc3Ryb2tlLXdpZHRoPSIyLjIiLz4KICA8cGF0aCBkPSJNMjMuNiAxMi40IDIwLjEgMjAuMSAxMi40IDIzLjYgMTUuOSAxNS45WiBNMTggMTYuOGExLjIgMS4yIDAgMSAwIDAgMi40IDEuMiAxLjIgMCAxIDAgMC0yLjRaIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGZpbGw9InVybCgjZmlyc3QtcnVuLWNvbXBhc3MpIi8+Cjwvc3ZnPgo=",
+      "versions": [
+        {
+          "version": "0.2.4",
+          "publishTimestamp": 1798452929,
+          "engines": {
+            "dsh": ">=0.2.2-rc.5 <0.2.3-0 || >=0.3.0-rc.1 <0.3.1-0 || >=0.4.0-rc.1 <0.4.1-0"
+          },
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-reading-bookmark",
+      "title": {
+        "en": "Reading bookmarks",
+        "zh": "阅读书签夹",
+        "zh-cn": "阅读书签夹"
+      },
+      "description": {
+        "en": "Save paragraph positions and notes in a conversation and jump back to them. Bookmarks stay on this device.",
+        "zh": "给会话里的段落加阅读书签和备注，随时跳回原位置。书签保存在本机。",
+        "zh-cn": "给会话里的段落加阅读书签和备注，随时跳回原位置。书签保存在本机。"
+      },
+      "author": "AXTUT",
+      "homepage": "https://github.com/AXTUT/dsh-reading-bookmark/releases/tag/v1.1.4",
+      "repository": {
+        "url": "https://github.com/AXTUT/dsh-reading-bookmark"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiBmaWxsPSJub25lIj4KICA8cGF0aCBkPSJNMTAgOS41YTIgMiAwIDAgMSAyLTJoMTAuNWEyIDIgMCAwIDEgMiAyVjI4bC03LjI1LTQuNjVMMTAgMjhWOS41WiIgZmlsbD0iIzgxNzBEMyIgZmlsbC1vcGFjaXR5PSIuMTciIHN0cm9rZT0iIzgyNzBENiIgc3Ryb2tlLXdpZHRoPSIyLjI1IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPHBhdGggZD0iTTE0IDEzaDYuNU0xNCAxNy41aDUiIHN0cm9rZT0iIzU4NzZERCIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMjggMTF2MTAiIHN0cm9rZT0iIzg5OTREOCIgc3Ryb2tlLW9wYWNpdHk9Ii43IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8L3N2Zz4K",
+      "versions": [
+        {
+          "version": "1.1.4",
+          "publishTimestamp": 1798451504,
+          "engines": {
+            "dsh": ">=0.2.2-rc.5 <0.2.3-0 || >=0.2.3-alpha.4 <0.2.4-0 || >=0.3.0-rc.1 <0.3.1-0 || >=0.4.0-rc.1 <0.4.1-0"
+          },
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-latex-input",
+      "title": {
+        "en": "Formula input",
+        "zh": "公式输入助手",
+        "zh-cn": "公式输入助手"
+      },
+      "description": {
+        "en": "Preview fractions and roots, resolve ambiguous input before converting it to LaTeX, or insert a symbol from the palette.",
+        "zh": "在输入框里预览分数、根号等公式，选择有歧义的写法后转换为 LaTeX，或从符号库插入符号。",
+        "zh-cn": "在输入框里预览分数、根号等公式，选择有歧义的写法后转换为 LaTeX，或从符号库插入符号。"
+      },
+      "author": "AXTUT",
+      "homepage": "https://github.com/AXTUT/dsh-latex-input/releases/tag/v0.1.4",
+      "repository": {
+        "url": "https://github.com/AXTUT/dsh-latex-input"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8cGF0aCBkPSJNOSAxOGgxOCIgc3Ryb2tlPSIjNDU2OUI2IiBzdHJva2Utd2lkdGg9IjIuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPHBhdGggZD0iTTE1IDEwLjVoNk0xNSAyNGw2IDMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzZCOTFENiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
+      "versions": [
+        {
+          "version": "0.1.4",
+          "publishTimestamp": 1798451902,
+          "engines": {
+            "dsh": "0.2.2-rc.5 || >=0.2.3-alpha.4 <0.2.4-0 || >=0.3.0-rc.1 <0.3.1-0 || >=0.4.0-rc.1 <0.4.1-0"
+          },
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-study-tools",
+      "title": {
+        "en": "Study workspace",
+        "zh": "学习工作台",
+        "zh-cn": "学习工作台"
+      },
+      "description": {
+        "en": "Answer quizzes, explore functions and tables, and work on code exercises in study mode.",
+        "zh": "在学习模式下做选择题和填空题，看函数图和表格，也可以在代码编辑器里完成练习。",
+        "zh-cn": "在学习模式下做选择题和填空题，看函数图和表格，也可以在代码编辑器里完成练习。"
+      },
+      "author": "AXTUT",
+      "homepage": "https://github.com/AXTUT/dsh-study-tools/releases/tag/v0.2.7",
+      "repository": {
+        "url": "https://github.com/AXTUT/dsh-study-tools"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPgogIDxyZWN0IHg9IjMiIHk9IjQiIHdpZHRoPSIxOCIgaGVpZ2h0PSIxNiIgcng9IjMiIC8+CiAgPHBhdGggZD0iTTcgOS41bDIgMiAyLTIiIC8+CiAgPHBhdGggZD0iTTEzLjUgOS41aDMuNSIgLz4KICA8cGF0aCBkPSJNNyAxNS41aDQiIC8+CiAgPHBhdGggZD0iTTEzLjUgMTUuNWgzLjUiIC8+Cjwvc3ZnPgo=",
+      "versions": [
+        {
+          "version": "0.2.7",
+          "publishTimestamp": 1798451999,
+          "engines": {
+            "dsh": "0.2.2-rc.5 || >=0.2.3-alpha.4 <0.2.4-0 || >=0.3.0-rc.1 <0.3.1-0 || >=0.4.0-rc.1 <0.4.1-0"
+          },
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-completion-check",
+      "title": {
+        "en": "Completion check",
+        "zh": "结束检查",
+        "zh-cn": "结束检查"
+      },
+      "description": {
+        "en": "Opt in per session to review unfinished work before a turn ends. The same agent may receive one prompt to continue.",
+        "zh": "在会话结束前做一次完成检查。若有遗漏，可提示原智能体在本轮继续一次。按会话开启，默认关闭。",
+        "zh-cn": "在会话结束前做一次完成检查。若有遗漏，可提示原智能体在本轮继续一次。按会话开启，默认关闭。"
+      },
+      "author": "AXTUT",
+      "homepage": "https://github.com/AXTUT/dsh-completion-check/releases/tag/v1.0.3",
+      "repository": {
+        "url": "https://github.com/AXTUT/dsh-completion-check"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiBmaWxsPSJub25lIj4KICA8cGF0aCBkPSJNMjQuOSAxMS44YTkgOSAwIDEgMCAxLjggOC45TTI1LjUgOC45djQuOWgtNC45IiBzdHJva2U9IiM2MjdBRDEiIHN0cm9rZS13aWR0aD0iMi4yNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPHBhdGggZD0ibTE0IDE4LjIgMi44IDIuOSA1LjMtNS43IiBzdHJva2U9IiM4MjcxQ0MiIHN0cm9rZS13aWR0aD0iMi4yNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+Cjwvc3ZnPgo=",
+      "versions": [
+        {
+          "version": "1.0.3",
+          "publishTimestamp": 1798451645,
+          "engines": {
+            "dsh": ">=0.2.2-rc.5 <0.2.3-0 || >=0.2.3-alpha.4 <0.2.4-0 || >=0.3.0-rc.1 <0.3.1-0 || >=0.4.0-rc.1 <0.4.1-0"
+          },
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-action-progress",
+      "title": {
+        "en": "Action progress",
+        "zh": "动作进度",
+        "zh-cn": "动作进度"
+      },
+      "description": {
+        "en": "Track to-dos, measured progress and background jobs above the composer. An optional floating window is available on Windows x64 Desktop.",
+        "zh": "在输入框上方查看待办、任务进度条和后台作业。Windows x64 桌面版可使用进度浮窗。",
+        "zh-cn": "在输入框上方查看待办、任务进度条和后台作业。Windows x64 桌面版可使用进度浮窗。"
+      },
+      "author": "AXTUT",
+      "homepage": "https://github.com/AXTUT/dsh-action-progress/releases/tag/v1.7.1",
+      "repository": {
+        "url": "https://github.com/AXTUT/dsh-action-progress"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiBmaWxsPSJub25lIj4KICA8cGF0aCBkPSJNOC41IDEwaDE5TTguNSAxN2gxNE04LjUgMjRoNiIgc3Ryb2tlPSIjODE5OEQwIiBzdHJva2Utd2lkdGg9IjIuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBvcGFjaXR5PSIuNDYiIC8+CiAgPHBhdGggZD0iTTguNSAxMEgyMW0tMTIuNSA3SDE2bS03LjUgN2gyIiBzdHJva2U9IiM1Mzc1RUIiIHN0cm9rZS13aWR0aD0iMi42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+CiAgPHBhdGggZD0ibTE5IDI0LjUgMy42IDMuMiA1LjItNS44IiBzdHJva2U9IiM4NDcwREIiIHN0cm9rZS13aWR0aD0iMi42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+Cjwvc3ZnPgo=",
+      "versions": [
+        {
+          "version": "1.7.1",
+          "publishTimestamp": 1798451801,
+          "engines": {
+            "dsh": ">=0.2.2-rc.5 <0.2.3-0 || >=0.3.0-rc.1 <0.3.1-0 || >=0.4.0-rc.1 <0.4.1-0"
+          },
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-dualtransfer",
+      "title": {
+        "en": "DualTransfer",
+        "zh": "双机传输 · DualTransfer",
+        "zh-cn": "双机传输 · DualTransfer"
+      },
+      "description": {
+        "en": "Exchange messages and hand off work at a Git commit between paired devices. Both devices must approve pairing. Evaluation only, not open source or for production.",
+        "zh": "双机协作：配对后在两端互发会话消息，按 Git 提交交接项目。双方都要批准配对。免费评估试用，非开源，勿用于生产。",
+        "zh-cn": "双机协作：配对后在两端互发会话消息，按 Git 提交交接项目。双方都要批准配对。免费评估试用，非开源，勿用于生产。"
+      },
+      "author": "AXTUT",
+      "homepage": "https://github.com/AXTUT/dsh-plugin-dualtransfer-trial/releases/tag/v0.2.17",
+      "repository": {
+        "url": "https://github.com/AXTUT/dsh-plugin-dualtransfer-trial",
+        "directory": "packages/dualtransfer"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMyNDU3ZDYiLz48cGF0aCBkPSJNMTQgMjNoMzNtLTgtOCA4IDgtOCA4TTUwIDQxSDE3bTgtOC04IDggOCA4IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PC9zdmc+Cg==",
+      "versions": [
+        {
+          "version": "0.2.17",
+          "publishTimestamp": 1798452248,
+          "engines": {
+            "dsh": "0.2.1-rc.2 || >=0.2.2-rc.1 <0.2.3-0 || >=0.3.0-rc.1 <0.3.1-0 || >=0.4.0-rc.1 <0.4.1-0"
+          },
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-gesture-control",
+      "title": {
+        "en": "Gesture control",
+        "zh": "手势控制",
+        "zh-cn": "手势控制"
+      },
+      "description": {
+        "en": "Control sessions and answer ordinary questions with one hand. Recognition runs locally and needs camera permission. Approvals stay in DSH.",
+        "zh": "用单手手势控制会话、回答普通问题。识别在本机进行，需相机权限；审批仍在原界面处理。",
+        "zh-cn": "用单手手势控制会话、回答普通问题。识别在本机进行，需相机权限；审批仍在原界面处理。"
+      },
+      "author": "AXTUT",
+      "homepage": "https://github.com/AXTUT/dsh-gesture-control/releases/tag/v0.1.10",
+      "repository": {
+        "url": "https://github.com/AXTUT/dsh-gesture-control"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI+PHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzI1NTljNCIvPjxwYXRoIGQ9Ik00MyA2N1YzNmE3IDcgMCAwIDEgMTQgMHYyMC0zMGE3IDcgMCAwIDEgMTQgMHYzMC0yMWE3IDcgMCAwIDEgMTQgMHYyOC0xNGE3IDcgMCAwIDEgMTQgMHYzMGMwIDE4LTEzIDMxLTMxIDMxLTEzIDAtMjEtNi0yOS0xN0wyNyA3NWE3IDcgMCAwIDEgMTEtOGwxMCAxMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Im0yMCAzMiA1LTltNzkgMiA3IDhNMTQgNDlsMTAtMm04MSAwIDEwIDIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzlkZTZmZiIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L3N2Zz4K",
+      "versions": [
+        {
+          "version": "0.1.10",
+          "publishTimestamp": 1798452040,
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.2.2-0 || >=0.2.2-rc.1 <0.2.3-0 || >=0.3.0-rc.1 <0.3.1-0 || >=0.4.0-rc.1 <0.4.1-0"
+          },
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    }
+  ]
+}
